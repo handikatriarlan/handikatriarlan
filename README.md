@@ -20,7 +20,7 @@ const arlan = {
 ## 📊 Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-721%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-722%20hrs%2016%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -28,34 +28,34 @@ const arlan = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    3 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   39.09 % 
-PHP                      2 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   21.75 % 
-Blade Template           58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-Python                   42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-JavaScript               32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+Other                    3 hrs 46 mins       ███████████░░░░░░░░░░░░░░   44.35 % 
+PHP                      2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   24.55 % 
+Blade Template           58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
+JavaScript               32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 45 mins       ████████████░░░░░░░░░░░░░   49.55 % 
-Opencode Cli             3 hrs 40 mins       ██████████░░░░░░░░░░░░░░░   38.30 % 
-OpenCode                 40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
-Code Oss                 29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+Opencode Cli             3 hrs 59 mins       ████████████░░░░░░░░░░░░░   46.84 % 
+VS Code                  3 hrs 38 mins       ███████████░░░░░░░░░░░░░░   42.84 % 
+OpenCode                 26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
+Code Oss                 26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
 
 💻 Operating System: 
-Linux                    9 hrs 36 mins       █████████████████████████   100.00 % 
+Linux                    8 hrs 30 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 54 mins (51.19%)
+⏱ AI Coding Time: 4 hrs 56 mins (57.99%)
 
-✍️ 711 lines written by AI, 481 lines written by hand (59.65% AI-written)
+✍️ 711 lines written by AI, 145 lines written by hand (83.06% AI-written)
 
-🔤 7,632,872 Input Tokens, 725,011 Output Tokens
+🔤 5,596,712 Input Tokens, 360,419 Output Tokens
 
-💵 $210.40 Estimated AI Cost This Week
+💵 $137.92 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 91 AI Prompts
+🧠 18 AI Sessions, 84 AI Prompts
 
 GPT                      711 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -63,12 +63,12 @@ Ember                    0 lines             ░░░░░░░░░░░�
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 59.65% of written lines came from AI
-📄 Detailed Prompter — average 653 characters per prompt
+🤖 AI-Driven — 83.06% of written lines came from AI
+📝 Concise Prompter — average 228 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 45.93% of changed lines were hand-edited
+🚀 High AI Trust — 27.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 23/12/2026 05:30:08 UTC
+ Last Updated on 24/12/2026 05:34:12 UTC
 <!--END_SECTION:waka-->
