@@ -28,49 +28,49 @@ const arlan = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    2 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   41.78 % 
-PHP                      1 hr 30 mins        ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
-JSON                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-JavaScript               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-Blade Template           27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+Other                    1 hr 43 mins        ██████████░░░░░░░░░░░░░░░   38.95 % 
+PHP                      1 hr 17 mins        ███████░░░░░░░░░░░░░░░░░░   28.91 % 
+JSON                     32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Blade Template           27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
+JavaScript               17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 34 mins       ██████████░░░░░░░░░░░░░░░   41.03 % 
-Opencode Cli             2 hrs 30 mins       ██████████░░░░░░░░░░░░░░░   40.06 % 
-OpenCode                 42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
-Code Oss                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
-Antigravity CLI          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+VS Code                  2 hrs 20 mins       █████████████░░░░░░░░░░░░   52.52 % 
+Opencode Cli             1 hr 36 mins        █████████░░░░░░░░░░░░░░░░   36.05 % 
+OpenCode                 27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
+Antigravity CLI          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+Code Oss                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
 
 💻 Operating System: 
-Linux                    6 hrs 15 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 45 mins (60.09%)
+⏱ AI Coding Time: 2 hrs 10 mins (49.07%)
 
-✍️ 711 lines written by AI, 108 lines written by hand (86.81% AI-written)
+✍️ 0 lines written by AI, 106 lines written by hand (0.0% AI-written)
 
-🔤 4,979,792 Input Tokens, 278,162 Output Tokens
+🔤 3,616,387 Input Tokens, 115,951 Output Tokens
 
-💵 $111.65 Estimated AI Cost This Week
+💵 $65.99 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 63 AI Prompts
+🧠 9 AI Sessions, 40 AI Prompts
 
-GPT                      711 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Ember                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 86.81% of written lines came from AI
-📝 Concise Prompter — average 464 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 398 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 14.34% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 05:04:04 UTC
+ Last Updated on 28/12/2026 05:37:18 UTC
 <!--END_SECTION:waka-->
